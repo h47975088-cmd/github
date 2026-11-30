@@ -1,11 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Haydar Cinema</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+<header>
+    <h1>🎬 HAYDAR <span>CINEMA</span></h1>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#movies">Фильмы</a>
+        <a href="#top">Рейтинг</a>
+    </nav>
+    <button id="loginBtn">Войти</button>
+    <button id="logoutBtn" hidden>Выйти</button>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>ТВОЙ МИР КИНО</h2>
+        <p>Смотри фильмы, оценивай и выбирай лучшее.</p>
+        <a href="#movies" class="main-btn">Смотреть фильмы</a>
+    </div>
+</section>
+
+<section class="container" id="movies">
+    <h2>Популярные фильмы</h2>
+    <input id="search" placeholder="🔍 Найти фильм...">
+    <div class="movies" id="movieList"></div>
+</section>
+
+<section class="container" id="top">
+    <h2>⭐ Рейтинг фильмов</h2>
+    <div id="ranking"></div>
+</section>
+
+<div class="modal" id="authModal">
+    <div class="modal-content">
+        <button class="close" id="closeAuth">✕</button>
+        <h2 id="authTitle">Вход</h2>
+        <input id="username" placeholder="Твоё имя" hidden>
+        <input id="email" type="email" placeholder="Твоя почта">
+        <input id="password" type="password" placeholder="Пароль">
+        <button id="authSubmit" class="main-btn">Войти</button>
+        <p id="switchAuth">Нет аккаунта? <a href="#">Регистрация</a></p>
+        <p id="authMessage"></p>
+    </div>
+</div>
+
+<div class="modal" id="playerModal">
+    <div class="video-content">
+        <button class="close" id="closePlayer">✕</button>
+        <h2 id="videoTitle">Фильм</h2>
+        <video id="videoPlayer" controls></video>
+    </div>
+</div>
+
+<footer>
+    <h2>HAYDAR CINEMA</h2>
+    <p>© 2026 Все права защищены</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
